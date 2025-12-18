@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Pay Electricity Bills",
+    "priority": "high",
+    "due": "2025-12-31T00:00:00.000Z",
+    "state": "todo"
+  },
+  {
+    "title": "Buy Milk",
+    "priority": "high",
+    "due": "2025-12-31T00:00:00.000Z",
+    "state": "todo"
+  }
+]
